@@ -60,4 +60,8 @@ private:
   static constexpr int backRightPwm = 4; //Pin of the back right motor pwm.
 }; 
 ```
+## BNO class
+The code also has a BNO class which allows it to know when the robot is off the table, and also the angle to which it is facing.
 
+## Pixy class
+A Pixy class is used to detect the ball, this will allows the movement class to try and reach the ball.
