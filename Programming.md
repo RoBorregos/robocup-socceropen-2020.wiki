@@ -21,11 +21,11 @@ private:
 ### Movement class
 This class uses the motor class to indicate the motors when to move, it also has the capacity to change the pwm of each individual motor, which allows the robot to move in non-standard angles.
 
-`class Movements
+```class Movements
 {
 public:
   Motor front_right_motor_ ;
   Motor front_left_motor_ ;
   Motor back_right_motor_ ;
   Motor back_left_motor_ ;
-};`
+};```
