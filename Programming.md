@@ -6,7 +6,6 @@ This class is used to create four objects, one for each motor. This allows the m
 {
 public:
     Motor(const int motorBackwards_, const int motorForward_, const int analogPin_);
-
     void forward();
     void backward();
     void stop();
