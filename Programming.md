@@ -45,12 +45,4 @@ private:
   void move225();
   void move270();
   void move315();
-  static constexpr int frontLeftMotorPins[2] = {10, 9}; 
-  static constexpr int frontRightMotorPins[2] = {30, 16};
-  static constexpr int backLeftMotorPins[2] = {11, 12}; 
-  static constexpr int backRightMotorPins[2] = {18, 17}; 
-  static constexpr int frontLeftPwm = 5; 
-  static constexpr int frontRightPwm = 8; 
-  static constexpr int backLeftPwm = 13; 
-  static constexpr int backRightPwm = 4; 
 };`
