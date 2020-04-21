@@ -25,18 +25,4 @@ This class uses the motor class to indicate the motors when to move, it also has
 `class Movements
 {
 public:
-  //Motors initialization.
-  Motor front_right_motor_;
-  Motor front_left_motor_;
-  Motor back_right_motor_;
-  Motor back_left_motor_;
-
-  Movements();
-  //Move in 8 standard angles.
-  void movement(int angle);
-  //Stop the robot.
-  void stop();
-  //Move in non standard angles.
-  void angleMovement(int angle);
-  void seguirPelota();
 };`
