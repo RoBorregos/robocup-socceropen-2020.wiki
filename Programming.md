@@ -2,7 +2,8 @@
 Two classes are used for the movement of the robot. 
 ### Motor class
 This class is used to create four objects, one for each motor. This allows the movement class to control each individual motor, making the code more simple and easy to read.
-```class Motor
+```c++
+class Motor
 {
 public:
     Motor(const int motorBackwards_, const int motorForward_, const int analogPin_);
@@ -16,16 +17,8 @@ private:
     int motorForward;
     int analogPin;
     float pwm = 0;
-};``` 
+};
+``` 
 
 ### Movement class
 This class uses the motor class to indicate the motors when to move, it also has the capacity to change the pwm of each individual motor, which allows the robot to move in non-standard angles.
-
-```class Movements
-{
-public:
-  Motor front_right_motor_ ;
-  Motor front_left_motor_ ;
-  Motor back_right_motor_ ;
-  Motor back_left_motor_ ;
-};```
