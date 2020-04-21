@@ -28,10 +28,4 @@ public:
   Motor front_left_motor_;
   Motor back_right_motor_;
   Motor back_left_motor_;
-
-  Movements();
-  void movement(int angle);
-  void stop();
-  void angleMovement(int angle);
-  void seguirPelota();
 };`
