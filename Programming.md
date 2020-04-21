@@ -56,5 +56,5 @@ private:
   static constexpr int frontLeftPwm = 5; //Pin of the front left motor pwm.
   static constexpr int frontRightPwm = 8; //Pin of the front right motor pwm.
   static constexpr int backLeftPwm = 13; //Pin of the back left motor pwm.
-  static constexpr int backRightPwm = 4; //Pin of the back right motor pwm..
+  static constexpr int backRightPwm = 4; //Pin of the back right motor pwm.
 };`
