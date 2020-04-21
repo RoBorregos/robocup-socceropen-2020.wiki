@@ -35,14 +35,4 @@ public:
   void stop();
   void angleMovement(int angle);
   void seguirPelota();
-
-private:
-  void move0();
-  void move45();
-  void move90();
-  void move135();
-  void move180();
-  void move225();
-  void move270();
-  void move315();
 };`
