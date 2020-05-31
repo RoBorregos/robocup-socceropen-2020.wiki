@@ -1,0 +1,1 @@
+The pixyCam2 used in the project is meant to be used with a slight angle of 15degrees. Meaning that the camera is pointed 15degrees towards the ground. This is an important step since the code won't work properly since the 'x' and 'y' axis of the camera will start on a different point.
